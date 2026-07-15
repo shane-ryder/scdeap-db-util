@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+db_migration_output/
+source_data.sql
+target_insert.sql
+mapping_report.md
+.DS_Store
+Thumbs.db
+

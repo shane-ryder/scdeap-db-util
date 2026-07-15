@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCDEAP DB Util"
+  short_description: "Export and remap SCDEAP BI view SQL"
+  default_prompt: "Use $scdeap-db-util to export a SCDEAP BI view config from one PostgreSQL database and generate remapped INSERT SQL for another."
